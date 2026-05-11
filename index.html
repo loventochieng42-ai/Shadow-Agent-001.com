@@ -1,0 +1,264 @@
+export default function ShadowAgentAcademy() {
+  const hackerLevels = [
+    {
+      title: 'Layer 1 - Beginner Explorer',
+      desc: 'Learn networking basics, internet safety, and ethical cybersecurity foundations.',
+      icon: '🛰️'
+    },
+    {
+      title: 'Layer 2 - System Learner',
+      desc: 'Understand Windows, Linux, and operating system fundamentals.',
+      icon: '💻'
+    },
+    {
+      title: 'Layer 3 - Terminal Rookie',
+      desc: 'Practice safe beginner terminal and PowerShell commands.',
+      icon: '⌨️'
+    },
+    {
+      title: 'Layer 4 - Network Defender',
+      desc: 'Learn how firewalls, routers, and secure connections work.',
+      icon: '🌐'
+    },
+    {
+      title: 'Layer 5 - Security Analyst',
+      desc: 'Study ethical cybersecurity concepts and digital defense strategies.',
+      icon: '🛡️'
+    },
+    {
+      title: 'Layer 6 - Ethical Security Specialist',
+      desc: 'Explore safe vulnerability awareness and cybersecurity best practices.',
+      icon: '🔐'
+    },
+    {
+      title: 'Layer 7 - Shadow Agent Elite',
+      desc: 'Advanced ethical cybersecurity learning and responsible digital protection.',
+      icon: '👑'
+    }
+  ];
+
+  const linuxCommands = [
+    'pwd - Show current folder',
+    'ls - List files and folders',
+    'cd - Change directory',
+    'mkdir - Create folder',
+    'touch - Create file',
+    'cp - Copy files',
+    'mv - Move or rename files',
+    'rm - Delete files',
+    'clear - Clear terminal screen'
+  ];
+
+  const powerShellCommands = [
+    'Get-Location - Show current directory',
+    'Get-ChildItem - List files and folders',
+    'Set-Location - Change directory',
+    'New-Item - Create file or folder',
+    'Copy-Item - Copy files',
+    'Move-Item - Move files',
+    'Remove-Item - Delete files',
+    'Clear-Host - Clear screen'
+  ];
+
+  return (
+    <div
+      className="min-h-screen bg-cover bg-center text-white"
+      style={{
+        backgroundImage:
+          "url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1920&auto=format&fit=crop')"
+      }}
+    >
+      <div className="bg-black/75 min-h-screen">
+        <header className="p-6 border-b border-cyan-500/30 backdrop-blur-md">
+          <div className="max-w-7xl mx-auto flex justify-between items-center">
+            <div>
+              <h1 className="text-4xl md:text-6xl font-extrabold text-cyan-400 tracking-widest drop-shadow-lg">
+                SHADOW AGENT 001
+              </h1>
+              <p className="text-gray-300 mt-2 text-lg">
+                Ethical Cybersecurity & Networking Academy
+              </p>
+            </div>
+
+            <button className="bg-cyan-500 hover:bg-cyan-400 text-black font-bold px-6 py-3 rounded-2xl shadow-2xl transition-all">
+              Join Premium Classes
+            </button>
+          </div>
+        </header>
+
+        <section className="max-w-7xl mx-auto px-6 py-20 text-center">
+          <h2 className="text-5xl font-black text-white mb-6">
+            Learn Ethical Cybersecurity The Smart Way
+          </h2>
+          <p className="max-w-3xl mx-auto text-gray-300 text-lg leading-relaxed">
+            Welcome to Shadow Agent 001 Academy. This platform teaches networking,
+            operating systems, terminal basics, and cybersecurity awareness in a
+            responsible and ethical way.
+          </p>
+
+          <div className="mt-10 flex flex-wrap justify-center gap-6">
+            <button className="bg-cyan-500 text-black font-bold px-8 py-4 rounded-2xl hover:scale-105 transition-all shadow-2xl">
+              Buy Credits
+            </button>
+
+            <button className="border border-cyan-400 px-8 py-4 rounded-2xl hover:bg-cyan-400 hover:text-black transition-all font-semibold">
+              View Courses
+            </button>
+          </div>
+        </section>
+
+        <section className="max-w-7xl mx-auto px-6 py-12">
+          <h2 className="text-4xl font-bold text-cyan-400 mb-10 text-center">
+            7 Layers of Becoming a Cybersecurity Expert
+          </h2>
+
+          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
+            {hackerLevels.map((level, index) => (
+              <div
+                key={index}
+                className="bg-white/10 border border-cyan-400/30 rounded-3xl p-8 backdrop-blur-md shadow-2xl hover:scale-105 transition-all"
+              >
+                <div className="text-6xl mb-4">{level.icon}</div>
+                <h3 className="text-2xl font-bold text-cyan-300 mb-3">
+                  {level.title}
+                </h3>
+                <p className="text-gray-200 leading-relaxed">{level.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="max-w-7xl mx-auto px-6 py-16">
+          <div className="grid lg:grid-cols-2 gap-10">
+            <div className="bg-white/10 rounded-3xl p-8 border border-cyan-400/30 backdrop-blur-md">
+              <h2 className="text-3xl font-bold text-cyan-400 mb-6">
+                What Is Networking?
+              </h2>
+
+              <p className="text-gray-200 leading-relaxed mb-4">
+                Networking is the process of connecting computers and devices so
+                they can communicate and share information. Networks power the
+                internet, websites, games, mobile apps, and cloud systems.
+              </p>
+
+              <ul className="space-y-3 text-gray-300">
+                <li>🌐 IP Address - Identifies a device on a network</li>
+                <li>📡 Router - Directs internet traffic</li>
+                <li>🔌 Switch - Connects devices in a local network</li>
+                <li>🛡️ Firewall - Helps protect systems from threats</li>
+                <li>⚡ Server - Provides services or data to users</li>
+              </ul>
+            </div>
+
+            <div className="bg-white/10 rounded-3xl p-8 border border-cyan-400/30 backdrop-blur-md">
+              <h2 className="text-3xl font-bold text-cyan-400 mb-6">
+                Introduction to Operating Systems
+              </h2>
+
+              <div className="space-y-5 text-gray-200">
+                <div>
+                  <h3 className="font-bold text-xl text-cyan-300">🐧 Linux</h3>
+                  <p>
+                    Linux is a powerful open-source operating system widely used
+                    in servers, cybersecurity labs, and programming.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="font-bold text-xl text-cyan-300">🪟 Windows</h3>
+                  <p>
+                    Windows is one of the most popular operating systems for
+                    personal computers and business environments.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="max-w-7xl mx-auto px-6 py-16">
+          <div className="grid lg:grid-cols-2 gap-10">
+            <div className="bg-white/10 rounded-3xl p-8 border border-cyan-400/30 backdrop-blur-md">
+              <h2 className="text-3xl font-bold text-cyan-400 mb-6">
+                Beginner Linux Commands
+              </h2>
+
+              <div className="space-y-3">
+                {linuxCommands.map((cmd, index) => (
+                  <div
+                    key={index}
+                    className="bg-black/50 p-4 rounded-xl border border-cyan-500/20 font-mono"
+                  >
+                    {cmd}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-white/10 rounded-3xl p-8 border border-cyan-400/30 backdrop-blur-md">
+              <h2 className="text-3xl font-bold text-cyan-400 mb-6">
+                Beginner PowerShell Commands
+              </h2>
+
+              <div className="space-y-3">
+                {powerShellCommands.map((cmd, index) => (
+                  <div
+                    key={index}
+                    className="bg-black/50 p-4 rounded-xl border border-cyan-500/20 font-mono"
+                  >
+                    {cmd}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="max-w-5xl mx-auto px-6 py-16">
+          <div className="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 border border-cyan-400/30 rounded-3xl p-10 text-center backdrop-blur-md">
+            <h2 className="text-4xl font-black text-cyan-300 mb-4">
+              Premium Access & Credits
+            </h2>
+
+            <p className="text-gray-200 max-w-2xl mx-auto mb-8 leading-relaxed">
+              Purchase credits to unlock advanced ethical cybersecurity lessons,
+              video tutorials, downloadable notes, and certification tracks.
+            </p>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="bg-black/40 rounded-2xl p-6 border border-cyan-500/20">
+                <h3 className="text-2xl font-bold text-cyan-300 mb-2">100 Credits</h3>
+                <p className="text-4xl font-black mb-4">$10</p>
+                <button className="bg-cyan-500 text-black px-6 py-3 rounded-xl font-bold w-full">
+                  Buy Now
+                </button>
+              </div>
+
+              <div className="bg-black/40 rounded-2xl p-6 border border-cyan-500/20 scale-105">
+                <h3 className="text-2xl font-bold text-cyan-300 mb-2">500 Credits</h3>
+                <p className="text-4xl font-black mb-4">$40</p>
+                <button className="bg-cyan-500 text-black px-6 py-3 rounded-xl font-bold w-full">
+                  Buy Now
+                </button>
+              </div>
+
+              <div className="bg-black/40 rounded-2xl p-6 border border-cyan-500/20">
+                <h3 className="text-2xl font-bold text-cyan-300 mb-2">1000 Credits</h3>
+                <p className="text-4xl font-black mb-4">$75</p>
+                <button className="bg-cyan-500 text-black px-6 py-3 rounded-xl font-bold w-full">
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer className="border-t border-cyan-500/30 py-8 text-center text-gray-400">
+          <p>
+            © 2026 SHADOW AGENT 001 — Ethical Cybersecurity Learning Platform
+          </p>
+        </footer>
+      </div>
+    </div>
+  );
+}
